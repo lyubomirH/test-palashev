@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="ChatRoom.Data/ChatRoom.Data.csproj" />
+  <Project Path="ChatRoom.Services/ChatRoom.Services.csproj" />
+  <Project Path="ChatRoom.Tests.Common/ChatRoom.Tests.Common.csproj" />
+  <Project Path="ChatRoom.Tests/ChatRoom.Tests.csproj" />
+  <Project Path="ChatRoom.WebApp/ChatRoom.WebApp.csproj" />
+</Solution>
